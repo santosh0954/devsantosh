@@ -1,0 +1,19 @@
+# Santosh Jha
+
+> Full stack software engineer in Noida, India. He takes software from first idea to production: architecture, microservices, APIs and the interface people use.
+
+- Current work: Full Stack Developer at Livexpert Technologies since July 2026. Leads the full stack development of a Hospital Management System and built a Lab Information System.
+- Before: Web Developer at Edunext Technologies (2024 to 2026), 50+ websites built and deployed; Web Developer at Mannat Technologies (2022 to 2024), ERP modules and REST APIs.
+- Own projects, working versions built: a hotel management system, Splitwave (shared expenses), an AI chatbot platform, Parkar (school software).
+- Works with: React, Next.js, TypeScript, Node.js, NestJS, PostgreSQL, Redis, Docker.
+- Contact: santoshjhavns@gmail.com
+
+## Pages
+
+- [Home](index.html): work, projects, skills and contact
+- [Tools](tools.html): image converter, form photos, document scanner and PDF editor, all in the browser
+- [Games](games.html): racing, fighter jet, mountain cycling and cricket
+
+## Use of this site
+
+Summarising, quoting briefly with credit and linking are welcome. Cloning or recreating the site, or training AI models on it, is not permitted. Terms: [LICENSE.txt](LICENSE.txt)

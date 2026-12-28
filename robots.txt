@@ -1,0 +1,29 @@
+# Santosh Jha: portfolio
+# Search engines and AI search are welcome. AI training is not.
+# (c) 2026 Santosh Jha. All rights reserved. Terms: /LICENSE.txt
+
+# AI training crawlers: please stay out.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: AI2Bot
+User-agent: Diffbot
+User-agent: omgili
+Disallow: /
+
+# Everyone else, including Googlebot, Bingbot, OAI-SearchBot,
+# Claude-SearchBot and PerplexityBot.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# When the site has an address, add:
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml

@@ -43,6 +43,7 @@ Santosh builds the whole system, from the database to the document that comes ou
 ## Evidence on Hand
 
 - Facts: `../portfolio-journey/src/lib/content.ts`, the most recent source, confirmed there with Santosh on 2026-12-26, except the start of work: September 2022, from Santosh on 2026-12-27. Where older portfolios differ, it wins.
+- Microservices and complete full stack work: from Santosh on 2026-12-28. The home intro stays general, not tied to one industry.
 - No product screenshots yet: work is shown with drawn placeholders, labelled as such, to be replaced by real ones.
 - Résumé PDF: `../portfolio-bento/public/Santosh_Jha_Resume.pdf`. Not checked for a phone number, so not published.
 - Absent, never to be invented: testimonials, client logos, live project links, product screenshots, other numbers.

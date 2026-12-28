@@ -1,0 +1,16 @@
+Copyright (c) 2026 Santosh Jha. All rights reserved.
+
+This website's design, text, drawings and original code belong to Santosh Jha.
+
+You may read it, link to it, quote short parts with credit, and summarise it
+to describe Santosh Jha and his work. This includes search engines and AI
+assistants.
+
+Without written permission you may not copy, clone or recreate this website,
+in whole or in substantial part, by hand or with an AI tool, or use it to
+train AI models.
+
+Third-party parts keep their own licences: the libraries in lib/ (see
+lib/LICENSES.txt), the fonts, and the technology logos.
+
+Permission: santoshjhavns@gmail.com
