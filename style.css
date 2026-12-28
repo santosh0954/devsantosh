@@ -1,0 +1,231 @@
+@font-face{font-family:"Libre Franklin";font-weight:400 600;font-display:swap;src:url("assets/fonts/libre-franklin-latin.woff2") format("woff2")}
+@font-face{font-family:"Jersey 20";font-weight:400;font-display:swap;src:url("assets/fonts/jersey-20-400-latin.woff2") format("woff2")}
+
+
+:root{
+  color-scheme:light;
+  --ground:#e4e6e7; --paper:#f7f8f8; --ink:#1b1f24; --mute:#4d565f; --line:#1b1f24; --rule:#c3c9cf;
+  --tint:#dde3e7; --soft:#aeb7bf; --teal:#0e6e73; --on-teal:#fff; --field:#0e6e73; --link:#0b5f64;
+  --shade:0 1px 0 rgb(255 255 255/.8),0 2px 4px rgb(20 40 50/.12),0 14px 30px -14px rgb(20 40 50/.35);
+  --matte:.6; --press:0 1px 0 rgb(255 255 255/.9); --press-on:0 -1px 0 rgb(0 30 34/.45);
+  --pix:"Jersey 20",ui-monospace,monospace;
+  --out:cubic-bezier(.16,1,.3,1);
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --ground:#25292e; --paper:#30353b; --ink:#eceff1; --mute:#b3bbc3; --line:#87919a; --rule:#454c54;
+  --tint:#3c434a; --soft:#6d7780; --teal:#4fb0b1; --on-teal:#10272a; --field:#174a4e; --link:#7fcfcf;
+  --shade:0 1px 0 rgb(255 255 255/.05),0 2px 4px rgb(0 0 0/.3),0 14px 30px -14px rgb(0 0 0/.6);
+  --matte:.32; --press:0 -1px 0 rgb(0 0 0/.65); --press-on:0 1px 0 rgb(255 255 255/.28);
+}
+*{box-sizing:border-box;margin:0}
+/* Matte finish: one still, even grain over the whole screen, like the surface of a paper display */
+body::after{content:"";position:fixed;inset:0;z-index:30;pointer-events:none;background:url("assets/matte.webp") 0 0/120px;opacity:var(--matte)}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{background:var(--ground);text-shadow:var(--press);color:var(--ink);font:400 1.0625rem/1.6 "Libre Franklin",system-ui,sans-serif;overflow-x:clip;transition:background-color .3s,color .3s}
+::selection{background:var(--teal);color:var(--on-teal);text-shadow:none}
+a{color:var(--link);text-underline-offset:.2em}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+h1,h2,h3{text-wrap:balance}
+h1{font-size:clamp(2.125rem,1.8rem + 1.2vw,2.75rem);line-height:1.15;font-weight:600;letter-spacing:-.025em}
+h2{font:400 clamp(2.125rem,1.9rem + 1vw,2.625rem)/1.1 var(--pix);letter-spacing:.005em}
+h3{font-size:1.1875rem;line-height:1.35;font-weight:600}
+p{text-wrap:pretty;max-width:65ch}
+.wrap{width:min(1080px,100% - 48px);margin-inline:auto}
+.meta{color:var(--mute);font-size:.9688rem}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--paper);padding:10px 16px}
+.skip:focus{top:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* Menu bar */
+.bar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:8px;height:48px;padding-inline:20px 12px;background:var(--paper);border-bottom:1.5px solid var(--line);font-size:1rem;transition:background-color .3s}
+/* A little rust where water would sit: both outer corners, the lower edge, and under the gearbox */
+.bar::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("assets/rust-left.webp") 0 100%/190px 48px no-repeat,url("assets/rust-centre.webp") 50% 100%/190px 48px no-repeat,url("assets/rust-right.webp") 100% 100%/170px 48px no-repeat}
+@media (max-width:899px){.bar::before{background-size:127px 32px,0 0,113px 32px}}
+.bar a{display:flex;align-items:center;height:100%;padding-inline:12px;color:inherit;text-decoration:none}
+.bar .me{font-weight:600;white-space:nowrap;margin-right:4px}
+.bar nav{display:flex;height:100%}
+.bar nav a:hover,.bar nav a:active{text-shadow:none;background:var(--ink);color:var(--paper)}
+.more{margin-left:auto}
+.bar [aria-current]{box-shadow:inset 0 -4px 0 var(--teal)}
+.clock{margin-inline:8px 0;color:var(--mute);font-variant-numeric:tabular-nums}
+.theme{width:44px;height:44px;display:grid;place-items:center;border:0;background:none;color:inherit;cursor:pointer}
+.theme[hidden]{display:none}
+.theme svg{width:20px}
+.theme g{display:none}
+[data-mode=system] .i-system,[data-mode=light] .i-light,[data-mode=dark] .i-dark{display:block}
+
+/* Gearbox: the page's scroll turns the gears. 12 teeth against 8, so the outer ones turn 1.5 times as fast, the other way */
+.gears{position:relative;flex:none;width:82px;height:38px;margin-inline:auto}
+.g{position:absolute;animation:turn linear both;animation-timeline:scroll(root)}
+.g1,.g3{--turn:-1620deg;top:5px;width:28px}.g1{left:0}.g3{right:0}
+.g2{--turn:1080deg;top:0;left:22px;width:38px}
+.g .l{stroke-width:1}
+@keyframes turn{to{rotate:var(--turn)}}
+.gears+.more{margin-left:0}
+@media (min-width:900px){.gears{position:absolute;left:50%;translate:-50%}.gears+.more{margin-left:auto}}
+
+/* Bit, the little walking computer. He lives on the footer line. main.js moves him. */
+.walkway{position:absolute;overflow:clip;bottom:100%;left:26px;right:26px;height:44px}
+.bit{position:absolute;left:0;bottom:0;width:34px;height:40px;padding:0;border:0;background:none;cursor:pointer;visibility:hidden;transition:visibility 0s .4s}
+.bit:focus-visible{outline-offset:-2px}
+.bit svg{display:block;overflow:visible;width:34px;height:40px;transform:translateY(110%);transition:transform .4s var(--out)}
+.bit.in{visibility:visible;transition-delay:0s}.bit.in svg{transform:none}
+.bit.left svg{scale:-1 1}.bit.walk .look{transform:translateX(2px)}
+.bit .look{fill:var(--paper);transform-box:fill-box;transform-origin:center;transition:transform .2s}
+.bit .arm{transform-box:fill-box;transform-origin:100% 0;transition:transform .2s}
+.bit .legs path{transform-box:fill-box;transform-origin:20% 0}
+.bit .torso{transition:transform .25s var(--out)}
+.bit .zed{opacity:0}
+.bit.walk .legs path{animation:stride .56s ease-in-out infinite alternate}
+.bit.walk .legs path+path{animation-direction:alternate-reverse}
+.bit.walk .torso{animation:bob .28s ease-in-out infinite alternate}
+@keyframes stride{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+@keyframes bob{to{transform:translateY(-1.5px)}}
+.bit.hey .arm{animation:wave .3s ease-in-out 6 alternate}
+@keyframes wave{from{transform:rotate(60deg)}to{transform:rotate(115deg)}}
+.bit.nap .legs{opacity:0}.bit.nap .torso{transform:translateY(12px)}.bit.nap .look{transform:scaleY(.25)}.bit.nap .zed{opacity:1}
+
+/* Buttons */
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:600 1rem/1 "Libre Franklin",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background-color .15s,color .15s,transform .15s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn:active{transform:translateY(1px)}
+.btn:hover{text-shadow:none}
+.btn.main{text-shadow:var(--press-on);background:var(--teal);border-color:var(--teal);color:var(--on-teal)}
+.btn.main:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+
+/* Windows */
+.win{background:var(--paper);border:1.5px solid var(--line);box-shadow:var(--shade);border-radius:3px;overflow:hidden}
+.win>svg{display:block;width:100%;height:auto;background:var(--paper)}
+.tb{position:relative;display:flex;align-items:center;justify-content:center;height:30px;border-bottom:1.5px solid var(--line);background:repeating-linear-gradient(var(--rule) 0 1px,transparent 1px 4px) 0 5px/100% 19px no-repeat var(--paper);user-select:none}
+.tb b,.tb h3{padding-inline:12px;background:var(--paper);font:400 1.25rem/1 var(--pix)}
+.tb i{position:absolute;left:10px;width:13px;height:13px;background:var(--paper);border:1.5px solid var(--line);box-shadow:0 0 0 4px var(--paper)}
+.sb{padding:6px 12px;border-top:1.5px solid var(--line);color:var(--mute);font-size:.8125rem;line-height:1.4}
+:is(svg,g) .l{stroke:var(--line);stroke-width:1.5} :is(svg,g) .n{fill:none}
+:is(svg,g) .k{fill:var(--ink)} :is(svg,g) .m{fill:var(--soft)} :is(svg,g) .t{fill:var(--tint)} :is(svg,g) .a{fill:var(--teal)} :is(svg,g) .w,:is(svg,g) .p{fill:var(--paper)} :is(svg,g) .s{fill:var(--teal)}
+svg text{font:400 24px var(--pix);fill:var(--ink)} svg .inv{fill:var(--on-teal)}
+
+/* Hero */
+.hero{padding-top:clamp(36px,6vh,64px);text-align:center;overflow:clip}
+.hero p{width:min(29em,100% - 48px);margin:10px auto 24px;font-size:1.125rem;color:var(--mute);text-wrap:balance}
+.mac{width:88px;margin-bottom:14px;overflow:visible}
+.smile{stroke:#1b1f24!important}
+.lids .w{fill:#fff}.lids .k{fill:#1b1f24}
+.lids{transform-origin:48px 35px;animation:blink 5.5s infinite}
+@keyframes blink{0%,95%,100%{transform:none}97.5%{transform:scaleY(.08)}}
+.desk{position:relative;width:min(1180px,100% - 32px);height:clamp(345px,41vw,465px);margin:clamp(32px,5vh,52px) auto 0;text-align:left}
+.desk .win{position:absolute;contain:layout paint style;animation:open .6s var(--out) backwards;will-change:translate}
+.desk .up>:not(.tb){display:none}.desk .up .tb{border-bottom:0}
+.w1{left:0;top:34px;width:37%}
+.w2{right:0;top:62px;width:37%;animation-delay:.08s!important}
+.w3{left:26%;top:0;width:48%;animation-delay:.16s!important}
+@keyframes open{from{scale:.86;opacity:0}}
+.pulse{animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.15}}
+@media (hover:hover) and (pointer:fine){.desk .tb{cursor:grab;touch-action:none}.desk .drag .tb{cursor:grabbing}}
+
+/* Livexpert */
+.now{position:relative;z-index:1;background:var(--field);color:#fff;text-shadow:0 -1px 0 rgb(0 20 24/.5);border-block:1.5px solid var(--line);padding-block:clamp(64px,9vw,112px)}
+.two{display:grid;grid-template-columns:1fr minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.now h2{margin-bottom:12px}
+.now .meta{color:#d3ebeb;margin-bottom:24px}
+.now p+p{margin-top:14px}
+.now .stack{margin-top:24px;font-weight:600}
+.print{color:var(--ink);text-shadow:var(--press)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;padding:0;border-bottom:1.5px solid var(--line);font-size:.875rem;text-align:center}
+.steps li{padding:9px 4px;animation:step 9s infinite}
+.steps li+li{border-left:1.5px solid var(--line)}
+.steps li:nth-child(2){animation-name:step2}.steps li:nth-child(3){animation-name:step3}
+@keyframes step{0%,8%{background:var(--teal);color:var(--on-teal);text-shadow:none}11%,97%{background:transparent;color:inherit}100%{background:var(--teal);color:var(--on-teal);text-shadow:none}}
+@keyframes step2{0%,8%{background:transparent;color:inherit}11%,80%{background:var(--teal);color:var(--on-teal);text-shadow:none}83%,100%{background:transparent;color:inherit}}
+@keyframes step3{0%,80%{background:transparent;color:inherit}83%,97%{background:var(--teal);color:var(--on-teal);text-shadow:none}100%{background:transparent;color:inherit}}
+.slot{padding:0 28px;overflow:hidden;background:var(--tint)}
+.sheet{padding:20px 22px 26px;margin-bottom:18px;background:var(--paper);border:1.5px solid var(--line);border-top:0;animation:print 9s infinite}
+@keyframes print{0%,6%{transform:translateY(-101%)}14%{transform:translateY(-72%)}18%{transform:translateY(-70%)}26%{transform:translateY(-40%)}30%{transform:translateY(-38%)}40%,84%{transform:none;animation-timing-function:cubic-bezier(.7,0,.84,0)}94%,100%{transform:translateY(108%)}}
+.sheet p{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid var(--line);padding-bottom:10px;margin-bottom:6px}
+.sheet p b{font:400 1.5rem/1 var(--pix)}.sheet p span{font-size:.8125rem;color:var(--mute)}
+.sheet table{width:100%;border-collapse:collapse;font-size:.875rem;font-variant-numeric:tabular-nums}
+.sheet th{text-align:left;font-weight:600}.sheet td{white-space:nowrap}.sheet td:last-child{color:var(--mute);text-align:right}
+.sheet th,.sheet td{padding:8px 0;border-bottom:1px solid var(--rule)}
+.print .sb{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:0;min-height:44px}
+.stop{min-width:64px;height:44px;margin-right:-12px;border:0;border-left:1.5px solid var(--line);background:none;color:var(--ink);font:600 .875rem/1 "Libre Franklin",system-ui,sans-serif;padding-inline:14px;cursor:pointer}
+.stop:hover{text-shadow:none;background:var(--ink);color:var(--paper)}
+.stop:focus-visible{outline-offset:-4px}
+.still .sheet,.still .steps li{animation:none}
+@media (hover:hover){.slot:hover .sheet,.print:has(.slot:hover) .steps li{animation:none}}
+
+/* Fasteners sit only where a fixed part is held: the four corners of the teal panel, the end of each job's bar, and both ends of the
+   closing bar. They screw tight as they scroll into view, and stay tight in browsers without scroll-driven animations. */
+.defs{position:absolute}
+.fix{position:absolute;width:24px;height:24px;overflow:visible;rotate:var(--rest,0deg);animation:tighten linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+@keyframes tighten{from{rotate:calc(var(--rest,0deg) - 540deg)}}
+.now .fix{--rest:45deg}.now .tr,.now .bl{--rest:-45deg}
+.tl,.tr{top:18px}.bl,.br{bottom:18px}.tl,.bl{left:18px}.tr,.br{right:18px}
+.jobs article,footer{position:relative}
+.row{--rest:30deg;width:20px;height:20px;top:-11px;right:0}
+.end{width:20px;height:20px;top:-10.5px;animation-range:entry 0% entry 200%}.end.le{left:0}.end.r{right:0}
+
+/* Rust starts at the metal: a stain and a drip under every bolt and nut, and along the lowest edges */
+body{position:relative;min-height:100vh}
+.now::before,body::before{content:"";position:absolute;pointer-events:none}
+.now::before{inset:0;background:url("assets/rust-bolt-a.webp") 6px 10px/48px 64px,url("assets/rust-bolt-b.webp") calc(100% - 6px) 10px/48px 64px,url("assets/rust-bolt-b.webp") 6px calc(100% + 14px)/48px 64px,url("assets/rust-bolt-a.webp") calc(100% - 6px) calc(100% + 14px)/48px 64px,url("assets/rust-left.webp") 0 100%/190px 48px,url("assets/rust-right.webp") 100% 100%/170px 48px;background-repeat:no-repeat}
+body::before{z-index:-1;inset:auto 0 0;height:48px;background:url("assets/rust-left.webp") 0 100%/190px 48px no-repeat,url("assets/rust-right.webp") 100% 100%/170px 48px no-repeat}
+.jobs article{background:url("assets/rust-bolt-a.webp") calc(100% + 10px) -18px/40px 53px no-repeat}
+.jobs article:nth-of-type(even){background-image:url("assets/rust-bolt-b.webp")}
+footer{background:url("assets/rust-bolt-b.webp") -10px -18px/40px 53px no-repeat,url("assets/rust-bolt-a.webp") calc(100% + 10px) -18px/40px 53px no-repeat}
+
+/* Jobs, projects, skills */
+.jobs,#projects,.skills,.contact{padding-top:clamp(72px,10vw,128px)}
+.jobs h2{margin-bottom:28px}
+.jobs article{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:8px 40px;padding-block:28px;border-top:1.5px solid var(--line)}
+.jobs p+p{margin-top:12px}
+.jobs .meta{margin-top:4px}
+#projects h2{margin-bottom:36px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:56px clamp(28px,5vw,64px)}
+.proj:nth-child(even){margin-top:64px}.proj:nth-child(odd):not(:first-child){margin-top:-64px}
+.proj .win{margin-bottom:20px;transition:translate .4s var(--out)}
+.proj h3+p{margin:6px 0 8px}
+@media (hover:hover){.proj:hover .win{translate:0 -4px}}
+.skills .lead{margin:10px 0 28px}
+/* Opened folders: one icon per skill, and pointing at one selects it the classic way, inverted */
+.folders{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.folders .win{display:flex;flex-direction:column}
+.f-f,.f-t{grid-column:span 7}.f-b,.f-d{grid-column:span 5}
+.folders ul{flex:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));align-content:center;gap:10px 4px;list-style:none;padding:22px 14px}
+.folders li{display:flex;flex-direction:column;align-items:center;gap:9px;padding:8px 2px;font-size:.9375rem;line-height:1.25;text-align:center}
+.folders li svg{box-sizing:content-box;width:34px;height:34px;padding:7px;border-radius:3px;fill:var(--ink)}
+.folders li .ln{fill:none;stroke:var(--ink);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.folders li .wide{width:46px;height:46px;padding:1px}
+.folders li span{padding:2px 6px}
+@media (hover:hover){.folders li:hover svg{background:var(--ink);fill:var(--paper)}.folders li:hover .ln{fill:none;stroke:var(--paper)}.folders li:hover span{background:var(--ink);color:var(--paper);text-shadow:none}}
+
+/* Contact */
+.contact{padding-bottom:clamp(72px,10vw,120px)}
+.contact .win{width:min(620px,100%);margin-inline:auto;text-align:center}
+.contact .body{padding:clamp(32px,6vw,52px) 24px}
+.contact p{margin:12px auto 24px;overflow-wrap:anywhere}
+.contact .links{display:flex;justify-content:center;gap:8px;margin:20px 0 0}
+.links a{padding:10px 12px}
+footer{padding-block:24px 32px;border-top:1px solid var(--soft);color:var(--mute);font-size:.9375rem;text-align:center}
+
+/* Loops stop when their section is out of view */
+.off *{animation-play-state:paused!important}
+
+@media (max-width:960px){.two{grid-template-columns:minmax(0,1fr)}.print{width:100%;max-width:560px}}
+@media (max-width:760px){
+  .bar{padding-inline:6px 2px;gap:0}.bar a{padding-inline:7px}.gears{width:26px;height:26px}.g1,.g3{display:none}.g2{left:0;width:26px}.clock{display:none}.gears+.more{margin-left:auto}.bar a[href$="#work"],.bar a[href$="#projects"]{display:none}
+  .desk{height:calc(56vw + 150px)}
+  .w1{left:0;top:0;width:80%}.w2{right:0;top:40px;width:80%}.w3{left:6%;top:80px;width:88%}
+  .two,.grid,.jobs article{grid-template-columns:minmax(0,1fr)}
+  .folders{gap:16px}.folders .win{grid-column:1/-1}.folders ul{grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px 0;padding:16px 6px}.folders li{font-size:.875rem}.folders li span{padding-inline:2px}
+  .proj:nth-child(n):not(#x){margin-top:0}
+  .slot{padding-inline:14px}.sheet{padding-inline:14px}
+}
+/* No pointer to follow: the eyes look around by themselves */
+@media (hover:none){.pupils{animation:look 9s ease-in-out infinite}@keyframes look{0%,18%,100%{transform:none}24%,40%{transform:translate(-4px,2px)}48%,64%{transform:translate(4px,1px)}72%,88%{transform:translate(0,4px)}}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:389px){.gears{display:none}}
+@media (max-width:374px){.bar{font-size:.875rem;padding-inline:4px 0}.bar a{padding-inline:6px}.bar .me{margin:0}.theme{width:40px}.sheet{padding-inline:10px;font-size:.8125rem}.slot{padding-inline:8px}.sheet table{font-size:.8125rem}}
+
+.win>img{display:block;width:100%;height:auto}

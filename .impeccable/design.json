@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-27T15:28:08Z",
+  "title": "Design System: Santosh Jha",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Platinum Ground",
+        "canonical": "#e4e6e7",
+        "tonalRamp": [
+          "oklch(15% 0.003 248)",
+          "oklch(26% 0.004 248)",
+          "oklch(38% 0.005 248)",
+          "oklch(49% 0.005 248)",
+          "oklch(61% 0.005 248)",
+          "oklch(72% 0.004 248)",
+          "oklch(84% 0.003 248)",
+          "oklch(95% 0.001 248)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f7f8f8",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1b1f24",
+        "tonalRamp": [
+          "oklch(15% 0.006 254)",
+          "oklch(26% 0.009 254)",
+          "oklch(38% 0.011 254)",
+          "oklch(49% 0.011 254)",
+          "oklch(61% 0.011 254)",
+          "oklch(72% 0.010 254)",
+          "oklch(84% 0.006 254)",
+          "oklch(95% 0.003 254)"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#4d565f",
+        "tonalRamp": [
+          "oklch(15% 0.009 248)",
+          "oklch(26% 0.015 248)",
+          "oklch(38% 0.019 248)",
+          "oklch(49% 0.019 248)",
+          "oklch(61% 0.019 248)",
+          "oklch(72% 0.016 248)",
+          "oklch(84% 0.010 248)",
+          "oklch(95% 0.005 248)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#1b1f24",
+        "tonalRamp": [
+          "oklch(15% 0.006 254)",
+          "oklch(26% 0.009 254)",
+          "oklch(38% 0.011 254)",
+          "oklch(49% 0.011 254)",
+          "oklch(61% 0.011 254)",
+          "oklch(72% 0.010 254)",
+          "oklch(84% 0.006 254)",
+          "oklch(95% 0.003 254)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Pinstripe",
+        "canonical": "#c3c9cf",
+        "tonalRamp": [
+          "oklch(15% 0.005 248)",
+          "oklch(26% 0.009 248)",
+          "oklch(38% 0.011 248)",
+          "oklch(49% 0.011 248)",
+          "oklch(61% 0.011 248)",
+          "oklch(72% 0.009 248)",
+          "oklch(84% 0.006 248)",
+          "oklch(95% 0.003 248)"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Tint",
+        "canonical": "#dde3e7",
+        "tonalRamp": [
+          "oklch(15% 0.004 237)",
+          "oklch(26% 0.007 237)",
+          "oklch(38% 0.008 237)",
+          "oklch(49% 0.008 237)",
+          "oklch(61% 0.008 237)",
+          "oklch(72% 0.007 237)",
+          "oklch(84% 0.005 237)",
+          "oklch(95% 0.002 237)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft Grey",
+        "canonical": "#aeb7bf",
+        "tonalRamp": [
+          "oklch(15% 0.008 245)",
+          "oklch(26% 0.012 245)",
+          "oklch(38% 0.015 245)",
+          "oklch(49% 0.015 245)",
+          "oklch(61% 0.015 245)",
+          "oklch(72% 0.013 245)",
+          "oklch(84% 0.008 245)",
+          "oklch(95% 0.004 245)"
+        ]
+      },
+      "teal": {
+        "role": "primary",
+        "displayName": "Desktop Teal",
+        "canonical": "#0e6e73",
+        "tonalRamp": [
+          "oklch(15% 0.040 201)",
+          "oklch(26% 0.064 201)",
+          "oklch(38% 0.080 201)",
+          "oklch(49% 0.080 201)",
+          "oklch(61% 0.080 201)",
+          "oklch(72% 0.068 201)",
+          "oklch(84% 0.044 201)",
+          "oklch(95% 0.020 201)"
+        ]
+      },
+      "on-teal": {
+        "role": "primary",
+        "displayName": "Text on Teal",
+        "canonical": "#f7f8f8",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "field": {
+        "role": "primary",
+        "displayName": "Teal Field",
+        "canonical": "#0e6e73",
+        "tonalRamp": [
+          "oklch(15% 0.040 201)",
+          "oklch(26% 0.064 201)",
+          "oklch(38% 0.080 201)",
+          "oklch(49% 0.080 201)",
+          "oklch(61% 0.080 201)",
+          "oklch(72% 0.068 201)",
+          "oklch(84% 0.044 201)",
+          "oklch(95% 0.020 201)"
+        ]
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "Link Teal",
+        "canonical": "#0b5f64",
+        "tonalRamp": [
+          "oklch(15% 0.036 201)",
+          "oklch(26% 0.058 201)",
+          "oklch(38% 0.072 201)",
+          "oklch(49% 0.072 201)",
+          "oklch(61% 0.072 201)",
+          "oklch(72% 0.061 201)",
+          "oklch(84% 0.040 201)",
+          "oklch(95% 0.018 201)"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Platinum Ground (dark)",
+        "canonical": "#25292e",
+        "tonalRamp": [
+          "oklch(15% 0.005 254)",
+          "oklch(26% 0.009 254)",
+          "oklch(38% 0.011 254)",
+          "oklch(49% 0.011 254)",
+          "oklch(61% 0.011 254)",
+          "oklch(72% 0.009 254)",
+          "oklch(84% 0.006 254)",
+          "oklch(95% 0.003 254)"
+        ]
+      },
+      "paper-dark": {
+        "role": "neutral",
+        "displayName": "Paper (dark)",
+        "canonical": "#30353b",
+        "tonalRamp": [
+          "oklch(15% 0.006 253)",
+          "oklch(26% 0.010 253)",
+          "oklch(38% 0.013 253)",
+          "oklch(49% 0.013 253)",
+          "oklch(61% 0.013 253)",
+          "oklch(72% 0.011 253)",
+          "oklch(84% 0.007 253)",
+          "oklch(95% 0.003 253)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark)",
+        "canonical": "#eceff1",
+        "tonalRamp": [
+          "oklch(15% 0.002 236)",
+          "oklch(26% 0.003 236)",
+          "oklch(38% 0.004 236)",
+          "oklch(49% 0.004 236)",
+          "oklch(61% 0.004 236)",
+          "oklch(72% 0.004 236)",
+          "oklch(84% 0.002 236)",
+          "oklch(95% 0.001 236)"
+        ]
+      },
+      "mute-dark": {
+        "role": "neutral",
+        "displayName": "Muted Ink (dark)",
+        "canonical": "#b3bbc3",
+        "tonalRamp": [
+          "oklch(15% 0.007 248)",
+          "oklch(26% 0.012 248)",
+          "oklch(38% 0.014 248)",
+          "oklch(49% 0.014 248)",
+          "oklch(61% 0.014 248)",
+          "oklch(72% 0.012 248)",
+          "oklch(84% 0.008 248)",
+          "oklch(95% 0.004 248)"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Line (dark)",
+        "canonical": "#87919a",
+        "tonalRamp": [
+          "oklch(15% 0.009 245)",
+          "oklch(26% 0.014 245)",
+          "oklch(38% 0.018 245)",
+          "oklch(49% 0.018 245)",
+          "oklch(61% 0.018 245)",
+          "oklch(72% 0.015 245)",
+          "oklch(84% 0.010 245)",
+          "oklch(95% 0.004 245)"
+        ]
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Pinstripe (dark)",
+        "canonical": "#454c54",
+        "tonalRamp": [
+          "oklch(15% 0.008 252)",
+          "oklch(26% 0.013 252)",
+          "oklch(38% 0.016 252)",
+          "oklch(49% 0.016 252)",
+          "oklch(61% 0.016 252)",
+          "oklch(72% 0.014 252)",
+          "oklch(84% 0.009 252)",
+          "oklch(95% 0.004 252)"
+        ]
+      },
+      "tint-dark": {
+        "role": "neutral",
+        "displayName": "Tint (dark)",
+        "canonical": "#3c434a",
+        "tonalRamp": [
+          "oklch(15% 0.008 248)",
+          "oklch(26% 0.012 248)",
+          "oklch(38% 0.015 248)",
+          "oklch(49% 0.015 248)",
+          "oklch(61% 0.015 248)",
+          "oklch(72% 0.013 248)",
+          "oklch(84% 0.008 248)",
+          "oklch(95% 0.004 248)"
+        ]
+      },
+      "soft-dark": {
+        "role": "neutral",
+        "displayName": "Soft Grey (dark)",
+        "canonical": "#6d7780",
+        "tonalRamp": [
+          "oklch(15% 0.009 245)",
+          "oklch(26% 0.015 245)",
+          "oklch(38% 0.018 245)",
+          "oklch(49% 0.018 245)",
+          "oklch(61% 0.018 245)",
+          "oklch(72% 0.016 245)",
+          "oklch(84% 0.010 245)",
+          "oklch(95% 0.005 245)"
+        ]
+      },
+      "teal-dark": {
+        "role": "primary",
+        "displayName": "Desktop Teal (dark)",
+        "canonical": "#4fb0b1",
+        "tonalRamp": [
+          "oklch(15% 0.045 196)",
+          "oklch(26% 0.073 196)",
+          "oklch(38% 0.091 196)",
+          "oklch(49% 0.091 196)",
+          "oklch(61% 0.091 196)",
+          "oklch(72% 0.077 196)",
+          "oklch(84% 0.050 196)",
+          "oklch(95% 0.023 196)"
+        ]
+      },
+      "on-teal-dark": {
+        "role": "primary",
+        "displayName": "Text on Teal (dark)",
+        "canonical": "#10272a",
+        "tonalRamp": [
+          "oklch(15% 0.015 207)",
+          "oklch(26% 0.024 207)",
+          "oklch(38% 0.029 207)",
+          "oklch(49% 0.029 207)",
+          "oklch(61% 0.029 207)",
+          "oklch(72% 0.025 207)",
+          "oklch(84% 0.016 207)",
+          "oklch(95% 0.007 207)"
+        ]
+      },
+      "field-dark": {
+        "role": "primary",
+        "displayName": "Teal Field (dark)",
+        "canonical": "#174a4e",
+        "tonalRamp": [
+          "oklch(15% 0.027 202)",
+          "oklch(26% 0.043 202)",
+          "oklch(38% 0.053 202)",
+          "oklch(49% 0.053 202)",
+          "oklch(61% 0.053 202)",
+          "oklch(72% 0.045 202)",
+          "oklch(84% 0.029 202)",
+          "oklch(95% 0.013 202)"
+        ]
+      },
+      "link-dark": {
+        "role": "primary",
+        "displayName": "Link Teal (dark)",
+        "canonical": "#7fcfcf",
+        "tonalRamp": [
+          "oklch(15% 0.039 196)",
+          "oklch(26% 0.063 196)",
+          "oklch(38% 0.079 196)",
+          "oklch(49% 0.079 196)",
+          "oklch(61% 0.079 196)",
+          "oklch(72% 0.067 196)",
+          "oklch(84% 0.043 196)",
+          "oklch(95% 0.020 196)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "name": {
+        "displayName": "Name",
+        "purpose": "the single h1. It is modest on purpose and never grows past 2.75rem."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "every h2. It is close to the name in size; the change of typeface does the separating."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "employers and project names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "all reading text, limited to 65ch."
+      },
+      "button-label": {
+        "displayName": "Button label",
+        "purpose": "buttons."
+      },
+      "window-title": {
+        "displayName": "Window title",
+        "purpose": "title bars."
+      },
+      "status": {
+        "displayName": "Status",
+        "purpose": "window status bars and other small print inside windows."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shade",
+        "value": "0 14px 30px -14px rgb(20 40 50/.35)",
+        "purpose": "Under every window, light theme."
+      },
+      {
+        "name": "shade-dark",
+        "value": "0 14px 30px -14px rgb(0 0 0/.6)",
+        "purpose": "Under every window, dark theme."
+      }
+    ],
+    "textures": [
+      {
+        "name": "matte",
+        "value": "url(\"assets/matte.webp\") 0 0/120px",
+        "purpose": "Still, fine grain over the whole screen; opacity .6 light, .32 dark"
+      }
+    ],
+    "motion": [
+      {
+        "name": "out",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Window opening, project lift and theme icon."
+      },
+      {
+        "name": "control",
+        "value": ".15s",
+        "purpose": "Button colour and press."
+      },
+      {
+        "name": "theme",
+        "value": ".3s",
+        "purpose": "Page and menu bar colour change."
+      },
+      {
+        "name": "lift",
+        "value": ".4s",
+        "purpose": "Project window rises 4px on hover."
+      },
+      {
+        "name": "theme-icon",
+        "value": ".5s",
+        "purpose": "Half-filled disc turns 180 degrees."
+      },
+      {
+        "name": "open",
+        "value": ".6s, delays 0s .08s .16s",
+        "purpose": "Hero windows open once on load."
+      },
+      {
+        "name": "pulse",
+        "value": "4s ease-in-out infinite",
+        "purpose": "One cell in the hero hospital drawing."
+      },
+      {
+        "name": "blink",
+        "value": "5.5s infinite",
+        "purpose": "Eyes of the computer."
+      },
+      {
+        "name": "print",
+        "value": "9s infinite",
+        "purpose": "Report sheet and its three steps, in step."
+      },
+      {
+        "name": "look",
+        "value": "9s ease-in-out infinite",
+        "purpose": "Pupils on devices without hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "960px"
+      },
+      {
+        "name": "single-column",
+        "value": "760px"
+      },
+      {
+        "name": "smallest",
+        "value": "374px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default action beside the main one.",
+      "html": "<button class=\"ds-btn\" type=\"button\">See my work</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1.5px solid var(--line);border-radius:8px;box-sizing:border-box;background:var(--paper);color:var(--ink);font:600 1rem/1 \"Libre Franklin\",system-ui,sans-serif;cursor:pointer;transition:background-color .15s,color .15s,transform .15s}.ds-btn:hover{background:var(--ink);border-color:var(--line);color:var(--paper)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid var(--link);outline-offset:3px}"
+    },
+    {
+      "name": "Main Button",
+      "kind": "button",
+      "refersTo": "button-main",
+      "description": "The one contact action.",
+      "html": "<button class=\"ds-btn-main\" type=\"button\">Email me</button>",
+      "css": ".ds-btn-main{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1.5px solid var(--line);border-radius:8px;box-sizing:border-box;background:var(--paper);color:var(--ink);font:600 1rem/1 \"Libre Franklin\",system-ui,sans-serif;cursor:pointer;transition:background-color .15s,color .15s,transform .15s}.ds-btn-main{background:var(--teal);border-color:var(--teal);color:var(--on-teal)}.ds-btn-main:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}.ds-btn-main:active{transform:translateY(1px)}.ds-btn-main:focus-visible{outline:2px solid var(--link);outline-offset:3px}"
+    },
+    {
+      "name": "Window",
+      "kind": "card",
+      "refersTo": "window",
+      "description": "Pinstriped window that holds a piece of work, with a status bar for labels.",
+      "html": "<div class=\"ds-win\"><div class=\"ds-tb\"><i class=\"ds-tb-box\"></i><b class=\"ds-tb-title\">Window title</b></div><svg class=\"ds-draw\" viewBox=\"0 0 600 200\" aria-hidden=\"true\"><path fill=\"var(--tint)\" d=\"M0 0h140v200H0z\"/><path fill=\"var(--teal)\" d=\"M12 40h116v28H12zM170 40h180v50H170z\"/><path fill=\"var(--soft)\" d=\"M24 90h70v7H24zM24 120h50v7H24zM170 116h300v7H170zM170 140h220v7H170z\"/><path fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\" d=\"M370 40h190v50H370z\"/></svg><div class=\"ds-sb\">Placeholder drawing</div></div>",
+      "css": ".ds-win{max-width:480px;margin:0;background:var(--paper);color:var(--ink);border:1.5px solid var(--line);box-shadow:var(--shade);border-radius:3px;overflow:hidden;font:400 1.0625rem/1.6 \"Libre Franklin\",system-ui,sans-serif}.ds-tb{position:relative;box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:30px;border-bottom:1.5px solid var(--line);background:repeating-linear-gradient(var(--rule) 0 1px,transparent 1px 4px) 0 5px/100% 19px no-repeat var(--paper);user-select:none}.ds-tb-title{padding-inline:12px;background:var(--paper);font:400 1.25rem/1 var(--pix)}.ds-tb-box{position:absolute;left:10px;width:13px;height:13px;box-sizing:border-box;background:var(--paper);border:1.5px solid var(--line);box-shadow:0 0 0 4px var(--paper)}.ds-sb{padding:6px 12px;border-top:1.5px solid var(--line);color:var(--mute);font-size:.8125rem;line-height:1.4}.ds-draw{display:block;width:100%;height:auto}"
+    },
+    {
+      "name": "Menu Bar",
+      "kind": "nav",
+      "refersTo": "menu-bar",
+      "description": "Sticky bar with the name, section links and the theme button.",
+      "html": "<header class=\"ds-bar\"><a class=\"ds-bar-link ds-bar-name\" href=\"#\">Site name</a><a class=\"ds-bar-link\" href=\"#\">Work</a><a class=\"ds-bar-link\" href=\"#\">Projects</a><a class=\"ds-bar-link\" href=\"#\">Contact</a><button class=\"ds-theme\" type=\"button\" aria-label=\"Dark mode\"><svg width=\"20\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"10\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 3a7 7 0 0 1 0 14Z\" fill=\"currentColor\"/></svg></button></header>",
+      "css": ".ds-bar{display:flex;align-items:center;gap:8px;height:48px;box-sizing:border-box;padding-inline:20px 12px;background:var(--paper);color:var(--ink);border-bottom:1.5px solid var(--line);font:400 1rem/1.6 \"Libre Franklin\",system-ui,sans-serif}.ds-bar-link{display:flex;align-items:center;height:100%;padding-inline:12px;color:inherit;text-decoration:none}.ds-bar-link:hover,.ds-bar-link:active{background:var(--ink);color:var(--paper)}.ds-bar-name{font-weight:600;margin-right:4px}.ds-bar-name:hover,.ds-bar-name:active{background:none;color:inherit}.ds-theme{width:44px;height:44px;margin-left:auto;display:grid;place-items:center;border:0;background:none;color:inherit;cursor:pointer}.ds-bar-link:focus-visible,.ds-theme:focus-visible{outline:2px solid var(--link);outline-offset:3px}"
+    },
+    {
+      "name": "Report Loop",
+      "kind": "custom",
+      "refersTo": "window",
+      "description": "Window that explains a three-step process with one 9s loop and a Pause button.",
+      "html": "<figure class=\"ds-win\"><div class=\"ds-tb\"><i class=\"ds-tb-box\"></i><b class=\"ds-tb-title\">From result to report</b></div><ol class=\"ds-steps\"><li>Result saved</li><li>Report made</li><li>Report sent</li></ol><div class=\"ds-slot\"><div class=\"ds-sheet\"><p class=\"ds-sheet-head\"><b>Report</b><span>Sample data</span></p><p class=\"ds-sheet-row\"><b>First value</b><span>14.1</span></p><p class=\"ds-sheet-row\"><b>Second value</b><span>88</span></p></div></div><figcaption class=\"ds-sb ds-sb-row\"><span>Illustration with made-up values</span><button class=\"ds-stop\" type=\"button\">Pause</button></figcaption></figure>",
+      "css": ".ds-win{max-width:480px;margin:0;background:var(--paper);color:var(--ink);border:1.5px solid var(--line);box-shadow:var(--shade);border-radius:3px;overflow:hidden;font:400 1.0625rem/1.6 \"Libre Franklin\",system-ui,sans-serif}.ds-tb{position:relative;box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:30px;border-bottom:1.5px solid var(--line);background:repeating-linear-gradient(var(--rule) 0 1px,transparent 1px 4px) 0 5px/100% 19px no-repeat var(--paper);user-select:none}.ds-tb-title{padding-inline:12px;background:var(--paper);font:400 1.25rem/1 var(--pix)}.ds-tb-box{position:absolute;left:10px;width:13px;height:13px;box-sizing:border-box;background:var(--paper);border:1.5px solid var(--line);box-shadow:0 0 0 4px var(--paper)}.ds-sb{padding:6px 12px;border-top:1.5px solid var(--line);color:var(--mute);font-size:.8125rem;line-height:1.4}.ds-steps{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin:0;padding:0;border-bottom:1.5px solid var(--line);font-size:.875rem;text-align:center}.ds-steps li{padding:9px 4px;animation:ds-step 9s infinite}.ds-steps li+li{border-left:1.5px solid var(--line)}.ds-steps li:nth-child(2){animation-name:ds-step2}.ds-steps li:nth-child(3){animation-name:ds-step3}.ds-slot{padding:0 28px;overflow:hidden;background:var(--tint)}.ds-sheet{padding:20px 22px 26px;margin-bottom:18px;background:var(--paper);border:1.5px solid var(--line);border-top:0;animation:ds-print 9s infinite}.ds-sheet p{display:flex;justify-content:space-between;align-items:baseline;margin:0}.ds-sheet-head{padding-bottom:10px;border-bottom:1.5px solid var(--line)}.ds-sheet-head b{font:400 1.5rem/1 var(--pix)}.ds-sheet-head span{font-size:.8125rem;color:var(--mute)}.ds-sheet-row{padding:8px 0;border-bottom:1px solid var(--rule);font-size:.875rem;font-variant-numeric:tabular-nums}.ds-sb-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:0;min-height:44px}.ds-stop{min-width:64px;height:44px;margin-right:-12px;padding-inline:14px;border:0;border-left:1.5px solid var(--line);background:none;color:var(--ink);font:600 .875rem/1 \"Libre Franklin\",system-ui,sans-serif;cursor:pointer}.ds-stop:hover,.ds-stop:active{background:var(--ink);color:var(--paper)}.ds-stop:focus-visible{outline:2px solid var(--link);outline-offset:-4px}@keyframes ds-step{0%,8%{background:var(--teal);color:var(--on-teal)}11%,97%{background:transparent;color:inherit}100%{background:var(--teal);color:var(--on-teal)}}@keyframes ds-step2{0%,8%{background:transparent;color:inherit}11%,80%{background:var(--teal);color:var(--on-teal)}83%,100%{background:transparent;color:inherit}}@keyframes ds-step3{0%,80%{background:transparent;color:inherit}83%,97%{background:var(--teal);color:var(--on-teal)}100%{background:transparent;color:inherit}}@keyframes ds-print{0%,6%{transform:translateY(-101%)}14%{transform:translateY(-72%)}18%{transform:translateY(-70%)}26%{transform:translateY(-40%)}30%{transform:translateY(-38%)}40%,84%{transform:none;animation-timing-function:cubic-bezier(.7,0,.84,0)}94%,100%{transform:translateY(108%)}}@media (hover:hover){.ds-slot:hover .ds-sheet,.ds-win:has(.ds-slot:hover) .ds-steps li{animation:none}}@media (prefers-reduced-motion:reduce){.ds-sheet,.ds-steps li{animation:none;transition:none}}"
+    },
+    {
+      "name": "Tracking Computer",
+      "kind": "custom",
+      "description": "Small computer above the name; on the page its pupils follow the pointer. Here it only blinks.",
+      "html": "<svg class=\"ds-mac\" viewBox=\"0 0 96 104\" aria-hidden=\"true\"><g stroke=\"var(--line)\" stroke-width=\"1.5\"><path fill=\"var(--paper)\" d=\"M10 6h76v80H10zM16 86h64v12H16z\"/><path fill=\"var(--teal)\" d=\"M19 15h58v44H19z\"/><path fill=\"none\" d=\"M50 73h26M20 73h5\"/><g class=\"ds-lids\"><circle fill=\"#fff\" cx=\"36\" cy=\"35\" r=\"9\"/><circle fill=\"#fff\" cx=\"60\" cy=\"35\" r=\"9\"/><circle fill=\"#1b1f24\" stroke=\"none\" cx=\"36\" cy=\"35\" r=\"4\"/><circle fill=\"#1b1f24\" stroke=\"none\" cx=\"60\" cy=\"35\" r=\"4\"/></g></g><path fill=\"none\" stroke=\"#1b1f24\" stroke-width=\"1.5\" d=\"M42 51q6 4 12 0\"/></svg>",
+      "css": ".ds-mac{width:88px;overflow:visible}.ds-lids{transform-origin:48px 35px;animation:ds-blink 5.5s infinite}@keyframes ds-blink{0%,95%,100%{transform:none}97.5%{transform:scaleY(.08)}}@media (prefers-reduced-motion:reduce){.ds-lids{animation:none;transition:none}}"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "window",
+      "description": "Window above title, paragraph and a muted status line; the card has no box.",
+      "html": "<article class=\"ds-proj\"><div class=\"ds-win\"><div class=\"ds-tb\"><i class=\"ds-tb-box\"></i><b class=\"ds-tb-title\">Project</b></div><svg class=\"ds-draw\" viewBox=\"0 0 600 200\" aria-hidden=\"true\"><path fill=\"var(--tint)\" d=\"M0 0h140v200H0z\"/><path fill=\"var(--teal)\" d=\"M12 40h116v28H12zM170 40h180v50H170z\"/><path fill=\"var(--soft)\" d=\"M24 90h70v7H24zM24 120h50v7H24zM170 116h300v7H170zM170 140h220v7H170z\"/><path fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\" d=\"M370 40h190v50H370z\"/></svg><div class=\"ds-sb\">Placeholder drawing</div></div><h3>Project name</h3><p>What it does and who it is for.</p><p class=\"ds-meta\">Working version built. Stack</p></article>",
+      "css": ".ds-win{max-width:480px;margin:0;background:var(--paper);color:var(--ink);border:1.5px solid var(--line);box-shadow:var(--shade);border-radius:3px;overflow:hidden;font:400 1.0625rem/1.6 \"Libre Franklin\",system-ui,sans-serif}.ds-tb{position:relative;box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:30px;border-bottom:1.5px solid var(--line);background:repeating-linear-gradient(var(--rule) 0 1px,transparent 1px 4px) 0 5px/100% 19px no-repeat var(--paper);user-select:none}.ds-tb-title{padding-inline:12px;background:var(--paper);font:400 1.25rem/1 var(--pix)}.ds-tb-box{position:absolute;left:10px;width:13px;height:13px;box-sizing:border-box;background:var(--paper);border:1.5px solid var(--line);box-shadow:0 0 0 4px var(--paper)}.ds-sb{padding:6px 12px;border-top:1.5px solid var(--line);color:var(--mute);font-size:.8125rem;line-height:1.4}.ds-draw{display:block;width:100%;height:auto}.ds-proj{max-width:480px;color:var(--ink);font:400 1.0625rem/1.6 \"Libre Franklin\",system-ui,sans-serif}.ds-proj .ds-win{margin-bottom:20px;transition:translate .4s var(--out)}.ds-proj h3{margin:0;font-size:1.1875rem;line-height:1.35;font-weight:600}.ds-proj p{margin:0}.ds-proj h3+p{margin:6px 0 8px}.ds-meta{color:var(--mute);font-size:.9688rem}@media (hover:hover){.ds-proj:hover .ds-win{translate:0 -4px}}@media (prefers-reduced-motion:reduce){.ds-proj .ds-win{animation:none;transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Classic Desktop",
+    "overview": "The page borrows the furniture of an early desktop computer: a menu bar, windows with pinstriped title bars, a pixel typeface and one desktop teal on a cool platinum grey. The furniture frames the work. The reading text stays in a plain grotesque at a comfortable size, so the page works as a professional document first and a period piece second.\n\nThe hero is centred and quiet. A small computer sits above the name and its eyes follow the pointer; that is the one surprise. Below it, three overlapping windows can be dragged, raised and rolled up. After the hero the layout settles into left-aligned columns and lists.\n\nLight is the default. The dark theme is a soft charcoal rather than black, chosen by the visitor and remembered. Every colour token changes with the theme; text on the teal field stays white in both.",
+    "keyCharacteristics": [
+      "Work appears inside windows; text sits directly on the matte ground",
+      "Near-black 1.5px lines in light, mid-grey in dark",
+      "One accent, a desktop teal",
+      "Pixel type for headings and window chrome, grotesque for reading",
+      "Small, few, slow loops that stop when out of view"
+    ],
+    "rules": [
+      {
+        "name": "The One Teal Rule",
+        "body": "Teal is the only hue. A full-width teal field belongs to one section, the current work; elsewhere teal stays inside controls, links and drawings.",
+        "section": "colors"
+      },
+      {
+        "name": "The Inversion Rule",
+        "body": "Hover on a button or menu link means ink fill with paper text, in both themes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pixel Chrome Rule",
+        "body": "Jersey 20 sets section headings, window titles and short labels inside windows. The name, sentences, buttons and links are always Libre Franklin.",
+        "section": "typography"
+      },
+      {
+        "name": "The Windows Float Rule",
+        "body": "Windows carry the shade; buttons, bars, lists and text blocks do not.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put each piece of work in a window with a pinstriped title bar, a 1.5px line and a 3px radius.",
+      "Do label drawings and sample values in the status bar until real screenshots replace them.",
+      "Do take colours from the tokens so that both themes work; drawings use the same tokens.",
+      "Do pause loops when their section is out of view, and animate only transform, translate, scale, opacity and flat colour.",
+      "Do remove all animation, pointer tracking and smooth scrolling under reduced motion, leaving the finished state visible.",
+      "Do keep controls at least 44px high, with the 2px link-teal focus outline."
+    ],
+    "donts": [
+      "Don't set the name larger than 2.75rem or in the pixel face.",
+      "Don't set sentences, buttons or links in Jersey 20.",
+      "Don't add a second accent hue or a second full-width teal section.",
+      "Don't give the window shade to buttons, lists or text blocks.",
+      "Don't use visible paper fibres, bumps or coarse grain. The finish is smooth and matte, and it is the same on every surface.",
+      "Don't make the dark theme black; its ground is #25292e.",
+      "Don't add a loop that runs off screen or delays reading."
+    ]
+  }
+}

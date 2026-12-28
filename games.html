@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Racing, fighter jet, mountain cycling and cricket games</title>
+<meta name="description" content="Four games to play in the browser: a 3D hill circuit, a 3D fighter jet, side-view mountain cycling and a 3D cricket run chase.">
+<meta name="theme-color" content="#f7f8f8">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jersey-20-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>{let m;try{m=localStorage.theme}catch{}if(m!=='light'&&m!=='dark')m='system';const d=document.documentElement.dataset;d.mode=m;d.theme=m==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):m}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<script src="site.js" defer></script>
+<script src="games/arcade.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="me" href="index.html">Santosh Jha</a>
+  <nav aria-label="Main">
+    <a href="index.html#work">Work</a>
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <span class="gears" aria-hidden="true">
+    <svg class="g g1" viewBox="0 0 28 28"><path class="p l" d="M21.64 15.58L25.51 17.74L24.78 19.49L20.52 18.28L18.28 20.52L19.49 24.78L17.74 25.51L15.58 21.64L12.42 21.64L10.26 25.51L8.51 24.78L9.72 20.52L7.48 18.28L3.22 19.49L2.49 17.74L6.36 15.58L6.36 12.42L2.49 10.26L3.22 8.51L7.48 9.72L9.72 7.48L8.51 3.22L10.26 2.49L12.42 6.36L15.58 6.36L17.74 2.49L19.49 3.22L18.28 7.48L20.52 9.72L24.78 8.51L25.51 10.26L21.64 12.42Z"/><circle class="t l" cx="14" cy="14" r="2.6"/></svg>
+    <svg class="g g2" viewBox="0 0 38 38"><path class="a l" d="M31.90 17.37L36.28 18.09L36.28 19.91L31.90 20.63L30.98 24.04L34.41 26.85L33.51 28.42L29.35 26.86L26.86 29.35L28.42 33.51L26.85 34.41L24.04 30.98L20.63 31.90L19.91 36.28L18.09 36.28L17.37 31.90L13.96 30.98L11.15 34.41L9.58 33.51L11.14 29.35L8.65 26.86L4.49 28.42L3.59 26.85L7.02 24.04L6.10 20.63L1.72 19.91L1.72 18.09L6.10 17.37L7.02 13.96L3.59 11.15L4.49 9.58L8.65 11.14L11.14 8.65L9.58 4.49L11.15 3.59L13.96 7.02L17.37 6.10L18.09 1.72L19.91 1.72L20.63 6.10L24.04 7.02L26.85 3.59L28.42 4.49L26.86 8.65L29.35 11.14L33.51 9.58L34.41 11.15L30.98 13.96Z"/><circle class="p l" cx="19" cy="19" r="5"/><path class="k" d="M18 14.5h2v4h-2z"/></svg>
+    <svg class="g g3" viewBox="0 0 28 28"><path class="p l" d="M21.64 15.58L25.51 17.74L24.78 19.49L20.52 18.28L18.28 20.52L19.49 24.78L17.74 25.51L15.58 21.64L12.42 21.64L10.26 25.51L8.51 24.78L9.72 20.52L7.48 18.28L3.22 19.49L2.49 17.74L6.36 15.58L6.36 12.42L2.49 10.26L3.22 8.51L7.48 9.72L9.72 7.48L8.51 3.22L10.26 2.49L12.42 6.36L15.58 6.36L17.74 2.49L19.49 3.22L18.28 7.48L20.52 9.72L24.78 8.51L25.51 10.26L21.64 12.42Z"/><circle class="t l" cx="14" cy="14" r="2.6"/></svg>
+  </span>
+  <nav class="more" aria-label="Extras">
+    <a href="tools.html">Tools</a>
+    <a href="games.html" aria-current="page">Games</a>
+  </nav>
+  <span class="clock" hidden>Noida <time></time></span>
+  <button class="theme" type="button" hidden>
+    <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+      <g class="i-system"><path d="M2.75 3.75h14.5v9.5H2.75zM7 16.75h6M10 13.25v3.5"/></g>
+      <g class="i-light"><circle cx="10" cy="10" r="3.5"/><path d="M10 1.5v2.25M10 16.25v2.25M1.5 10h2.25M16.25 10h2.25M4 4l1.6 1.6M14.4 14.4 16 16M4 16l1.6-1.6M14.4 5.6 16 4"/></g>
+      <g class="i-dark"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7Z"/></g>
+    </svg>
+  </button>
+</header>
+
+<main id="main" class="wrap page">
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+  <g id="bolt"><circle class="t l" cx="12" cy="12" r="11"/><path class="p l" d="M20.60 12.00L16.30 19.45L7.70 19.45L3.40 12.00L7.70 4.55L16.30 4.55Z"/><path class="k" d="M7.4 11h9.2v2H7.4z"/></g>
+  <g id="nut"><path class="p l" d="M22.60 12.00L17.30 21.18L6.70 21.18L1.40 12.00L6.70 2.82L17.30 2.82Z"/><circle class="t l" cx="12" cy="12" r="5"/></g>
+</defs></svg>
+<h1>Games</h1>
+<p class="lead">Four small games. Play with a keyboard or with touch.</p>
+<noscript><p>The games need JavaScript.</p></noscript>
+<div class="shelf">
+  <a class="win game" href="#race" data-game="race"><div class="tb"><i></i><h2 class="name">Hill Circuit</h2></div><img src="assets/games/race.webp" width="960" height="540" alt="" loading="lazy"><div class="about"><p>Three laps against five rivals. Drift through the bends to fill the boost.</p><p class="meta">3D racing <b data-best="race"></b></p></div></a>
+  <a class="win game" href="#jet" data-game="jet"><div class="tb"><i></i><h2 class="name">Sky Patrol</h2></div><img src="assets/games/jet.webp" width="960" height="540" alt="" loading="lazy"><div class="about"><p>Hold a target in the ring to lock a missile, and keep the airships away from the islands.</p><p class="meta">3D flying <b data-best="jet"></b></p></div></a>
+  <a class="win game" href="#ride" data-game="ride"><div class="tb"><i></i><h2 class="name">Ridge Rider</h2></div><img src="assets/games/ride.webp" width="960" height="540" alt="" loading="lazy"><div class="about"><p>Pedal over the mountains, save your energy, and land your flips.</p><p class="meta">2D cycling <b data-best="ride"></b></p></div></a>
+  <a class="win game" href="#chase" data-game="chase"><div class="tb"><i></i><h2 class="name">Last Over</h2></div><img src="assets/games/chase.webp" width="960" height="540" alt="" loading="lazy"><div class="about"><p>Read the ball, pick your side, and time the shot to win the chase.</p><p class="meta">3D cricket <b data-best="chase"></b></p></div></a>
+</div>
+<section class="win stage" hidden></section>
+</main>
+
+<footer class="wrap">
+  <div class="walkway">
+    <button class="bit" type="button" hidden>
+      <svg viewBox="0 0 34 40" aria-hidden="true">
+        <g class="legs"><path class="k" d="M11 27h3v10h4v3h-7z"/><path class="k" d="M20 27h3v10h4v3h-7z"/></g>
+        <g class="torso">
+          <path class="l n" d="M17 6V3"/><circle class="a l" cx="17" cy="2.75" r="1.75"/>
+          <path class="l n arm" d="M4.5 19 1.5 23"/>
+          <path class="p l" d="M4.5 6h25v21h-25z"/><path class="s l" d="M8 9.5h18v12H8z"/>
+          <path class="k look" d="M14 13h2.5v5H14zM20 13h2.5v5H20z"/>
+        </g>
+        <path class="l n zed" d="M27.5 4h4l-4 5h4"/>
+      </svg>
+    </button>
+  </div>
+  <svg class="fix end le" viewBox="0 0 24 24" aria-hidden="true"><use href="#bolt"/></svg>Santosh Jha, Noida, India<svg class="fix end r" viewBox="0 0 24 24" aria-hidden="true"><use href="#bolt"/></svg></footer>
+</body>
+</html>
